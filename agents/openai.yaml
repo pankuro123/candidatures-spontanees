@@ -1,0 +1,4 @@
+interface:
+  display_name: "Candidatures spontanées"
+  short_description: "Trouver des contacts et préparer des candidatures de stage"
+  default_prompt: "Utilise $candidatures-spontanees pour démarrer ma recherche de stage. Demande-moi mon CV et mes préférences avant de préparer mes candidatures."
